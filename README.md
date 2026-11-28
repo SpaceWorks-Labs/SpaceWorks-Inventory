@@ -265,7 +265,7 @@ at local Mailpit explicitly if they predate these defaults. Admin email settings
 
 ## Design system
 
-Space Works Inventory follows the [Space Works design system](https://spaceworks-labs.github.io/SpaceWorks-Design/):
+Space Works Inventory follows the [Space Works design system](https://system.spaceworkslabs.tech/):
 neutral first, accent second, and one bold moment per layout.
 
 | | Colour | Hex | Used for |
